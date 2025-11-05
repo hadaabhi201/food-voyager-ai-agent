@@ -1,0 +1,96 @@
+# ----------------------------
+# Python and Virtual Environment
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+venv/
+.env/
+.env.bak
+.venv/
+ENV/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.cache/
+
+# ----------------------------
+# IDE / Editor / OS files
+# ----------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs / Temp files
+# ----------------------------
+logs/
+*.log
+*.tmp
+*.bak
+
+# ----------------------------
+# Data & Artifacts
+# ----------------------------
+data/vectorstore/
+data/embeddings/
+data/chroma/
+data/qdrant/
+data/*.db
+retriever/index_cache/
+retriever/__pycache__/
+outputs/
+results/
+runs/
+checkpoints/
+tmp/
+
+# ----------------------------
+# Model and Hugging Face cache
+# ----------------------------
+models/
+huggingface/
+hf_cache/
+~/.cache/huggingface/
+~/.cache/torch/
+
+# ----------------------------
+# Environment / Keys / Secrets
+# ----------------------------
+.env
+.env.local
+.env.dev
+.env.prod
+.env.test
+credentials.json
+openai_key.txt
+hf_token.txt
+
+# ----------------------------
+# Jupyter / Colab
+# ----------------------------
+.ipynb_checkpoints/
+*.ipynb_save/
+notebooks/.ipynb_checkpoints/
+
+# ----------------------------
+# Build / Distribution
+# ----------------------------
+build/
+dist/
+*.tar.gz
+*.whl
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.swp
+*.swo
+*.bak
+*.old
+rag/chroma_db
